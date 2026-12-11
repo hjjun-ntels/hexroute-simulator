@@ -1,6 +1,8 @@
 # HexRoute — Phase 01
 
-React + FastAPI + H3 기반 한국 지도 배송 시뮬레이터. 개인 학습용 MVP. 쿠팡 내부 구현이나 데이터와 무관함.
+React + FastAPI + H3 기반 한국 지도 배송 시뮬레이터. 개인 학습용 MVP. 
+( 쿠팡 에서 해당 알고리즘으로 최적 루트 계산한다길래 시뮬레이터 만들어봄 )
+
 
 ## 구현 기능
 - OpenStreetMap / Leaflet 실제 지도, 국내 6개 지역 이동 및 자유 탐색
